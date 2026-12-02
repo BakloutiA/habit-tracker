@@ -1,0 +1,2 @@
+questionary>=1.10
+pytest>=7.0
